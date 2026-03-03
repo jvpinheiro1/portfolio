@@ -1,0 +1,12 @@
+{
+  "name": "jvpg-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio pessoal de João Vitor Pinheiro Garcia",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
